@@ -1,0 +1,180 @@
+{
+  "sites": [
+    {
+      "id": "kasubi-tombs",
+      "name": "Kasubi Tombs",
+      "coords": [0.3321, 32.5529],
+      "category": "historical",
+      "description": "The burial grounds for the Kabakas of Buganda, a UNESCO World Heritage Site and important cultural symbol.",
+      "imageUrl": "https://images.unsplash.com/photo-1589552958344-5dda6e47e9a3?w=400"
+    },
+    {
+      "id": "lubiri-palace",
+      "name": "Lubiri Palace (Mengo Palace)",
+      "coords": [0.3036, 32.5639],
+      "category": "historical",
+      "description": "Official palace of the Kabaka of Buganda, featuring historical significance and traditional architecture.",
+      "imageUrl": "https://images.unsplash.com/photo-1564507004663-b6dfb3c824d5?w=400"
+    },
+    {
+      "id": "bulange",
+      "name": "Bulange (Buganda Parliament)",
+      "coords": [0.3092, 32.5664],
+      "category": "historical",
+      "description": "The administrative headquarters of the Buganda Kingdom, showcasing magnificent traditional architecture.",
+      "imageUrl": "https://images.unsplash.com/photo-1564507004663-b6dfb3c824d5?w=400"
+    },
+    {
+      "id": "wamala-tombs",
+      "name": "Wamala Tombs",
+      "coords": [0.4289, 32.4667],
+      "category": "historical",
+      "description": "Burial site of Kabaka Suuna II, known for its historical significance and traditional Buganda architecture.",
+      "imageUrl": "https://images.unsplash.com/photo-1589552958344-5dda6e47e9a3?w=400"
+    },
+    {
+      "id": "naggalabi-buddo",
+      "name": "Naggalabi Buddo Coronation Site",
+      "coords": [0.2833, 32.5167],
+      "category": "historical",
+      "description": "Traditional coronation site for Buganda kings, rich in cultural rituals and history.",
+      "imageUrl": "https://images.unsplash.com/photo-1564507004663-b6dfb3c824d5?w=400"
+    },
+    {
+      "id": "uganda-martyrs",
+      "name": "Uganda Martyrs Shrine Namugongo",
+      "coords": [0.3765, 32.6358],
+      "category": "historical",
+      "description": "Commemorates the 45 Christian martyrs executed between 1885-1887 for their faith.",
+      "imageUrl": "https://images.unsplash.com/photo-1589552958344-5dda6e47e9a3?w=400"
+    },
+    {
+      "id": "independence-monument",
+      "name": "Independence Monument",
+      "coords": [0.3167, 32.5833],
+      "category": "historical",
+      "description": "Iconic monument celebrating Uganda's independence from British colonial rule in 1962.",
+      "imageUrl": "https://images.unsplash.com/photo-1564507004663-b6dfb3c824d5?w=400"
+    },
+    {
+      "id": "uganda-museum",
+      "name": "Uganda Museum",
+      "coords": [0.3276, 32.5836],
+      "category": "cultural",
+      "description": "The oldest museum in East Africa, showcasing Uganda's cultural heritage and historical artifacts.",
+      "imageUrl": "https://images.unsplash.com/photo-1564507004663-b6dfb3c824d5?w=400"
+    },
+    {
+      "id": "ndere-center",
+      "name": "Ndere Cultural Center",
+      "coords": [0.3187, 32.5861],
+      "category": "cultural",
+      "description": "Showcases traditional music, dance, and cultural performances from all over Uganda.",
+      "imageUrl": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400"
+    },
+    {
+      "id": "bahai-temple",
+      "name": "Bahai Temple",
+      "coords": [0.3614, 32.6089],
+      "category": "cultural",
+      "description": "The only Bahai temple in Africa, known for its beautiful architecture and peaceful gardens.",
+      "imageUrl": "https://images.unsplash.com/photo-1589552958344-5dda6e47e9a3?w=400"
+    },
+    {
+      "id": "national-mosque",
+      "name": "Uganda National Mosque (Gaddafi Mosque)",
+      "coords": [0.3153, 32.5653],
+      "category": "cultural",
+      "description": "Largest mosque in East Africa with stunning architecture and panoramic views of Kampala.",
+      "imageUrl": "https://images.unsplash.com/photo-1589552958344-5dda6e47e9a3?w=400"
+    },
+    {
+      "id": "rubaga-cathedral",
+      "name": "St. Mary's Cathedral Rubaga",
+      "coords": [0.2936, 32.5508],
+      "category": "cultural",
+      "description": "Historic Catholic cathedral and the seat of the Archbishop of Kampala.",
+      "imageUrl": "https://images.unsplash.com/photo-1589552958344-5dda6e47e9a3?w=400"
+    },
+    {
+      "id": "cultural-centre",
+      "name": "Uganda National Cultural Centre",
+      "coords": [0.3189, 32.5803],
+      "category": "cultural",
+      "description": "Premier venue for performing arts, theater, and cultural exhibitions in Uganda.",
+      "imageUrl": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400"
+    },
+    {
+      "id": "nommo-gallery",
+      "name": "Nommo Gallery",
+      "coords": [0.3208, 32.5822],
+      "category": "cultural",
+      "description": "National art gallery showcasing contemporary and traditional Ugandan artwork.",
+      "imageUrl": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400"
+    },
+    {
+      "id": "namirembe-cathedral",
+      "name": "Namirembe Cathedral (St. Paul's Cathedral)",
+      "coords": [0.3092, 32.5564],
+      "category": "cultural",
+      "description": "Oldest Anglican cathedral in Uganda, built in 1903 with significant historical importance.",
+      "imageUrl": "https://images.unsplash.com/photo-1589552958344-5dda6e47e9a3?w=400"
+    },
+    {
+      "id": "lake-mburo",
+      "name": "Lake Mburo National Park",
+      "coords": [-0.6406, 30.9852],
+      "category": "natural",
+      "description": "A compact safari park with zebras, impalas, hippos, and diverse bird life.",
+      "imageUrl": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=400"
+    },
+    {
+      "id": "entebbe-gardens",
+      "name": "Entebbe Botanical Gardens",
+      "coords": [0.0500, 32.4639],
+      "category": "natural",
+      "description": "Beautiful gardens with diverse plant species, bird watching, and scenic lake views.",
+      "imageUrl": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=400"
+    },
+    {
+      "id": "mabira-forest",
+      "name": "Mabira Forest Reserve",
+      "coords": [0.4167, 33.0167],
+      "category": "natural",
+      "description": "Large tropical rainforest with hiking trails, bird watching, and zip-lining adventures.",
+      "imageUrl": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=400"
+    },
+    {
+      "id": "ssezibwa-falls",
+      "name": "Ssezibwa Falls",
+      "coords": [0.4500, 32.9167],
+      "category": "natural",
+      "description": "Cultural and natural heritage site with beautiful waterfalls and cultural significance.",
+      "imageUrl": "https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?w=400"
+    },
+    {
+      "id": "mpanga-forest",
+      "name": "Mpanga Forest Reserve",
+      "coords": [0.2333, 32.3333],
+      "category": "natural",
+      "description": "Tropical forest with nature trails, primate watching, and diverse bird species.",
+      "imageUrl": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=400"
+    },
+    {
+      "id": "ziwa-rhino",
+      "name": "Ziwa Rhino Sanctuary",
+      "coords": [1.8833, 32.2333],
+      "category": "natural",
+      "description": "Only place in Uganda to see wild rhinos, with guided tracking tours available.",
+      "imageUrl": "https://images.unsplash.com/photo-1557050543-4d5f4e07ef46?w=400"
+    },
+    {
+      "id": "lutembe-bay",
+      "name": "Lutembe Bay Wetland",
+      "coords": [0.0833, 32.5333],
+      "category": "natural",
+      "description": "Important bird area and Ramsar site with migratory bird populations and lake views.",
+      "imageUrl": "https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=400"
+    }
+  ]
+}
